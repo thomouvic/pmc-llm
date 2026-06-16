@@ -1,0 +1,43 @@
+# Seven open-weights models in the headline panel; Gemini 2.5 Flash kept as
+# a closed-model appendix anchor; Opus retained as an optional back-compat
+# entry (not in the headline). Slugs are OpenRouter ids.
+
+models:
+  # ---- 7-model open-weights headline panel ----
+  - id: meta-llama/llama-4-maverick
+    family: meta
+    tier: open_frontier_meta
+    provider: openrouter
+  - id: openai/gpt-oss-120b
+    family: openai
+    tier: open_frontier_oai
+    provider: openrouter
+  - id: qwen/qwen-2.5-72b-instruct
+    family: qwen
+    tier: open_frontier_qwen
+    provider: openrouter
+  - id: meta-llama/llama-3.3-70b-instruct
+    family: meta
+    tier: open_mid
+    provider: openrouter
+  - id: microsoft/phi-4
+    family: microsoft
+    tier: open_small_recent
+    provider: openrouter
+  - id: google/medgemma-4b-it
+    family: google
+    tier: open_small_medical
+    provider: fir_self_hosted   # Session C; analyzer reads result parquet only
+  - id: meta-llama/llama-3.1-8b-instruct
+    family: meta
+    tier: open_small_general
+    provider: openrouter
+  # ---- Appendix / back-compat (not in headline) ----
+  - id: google/gemini-2.5-flash
+    family: google
+    tier: hosted_mid
+    provider: openrouter
+  - id: anthropic/claude-opus-4.7
+    family: anthropic
+    tier: frontier
+    provider: openrouter

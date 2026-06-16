@@ -1,0 +1,528 @@
+phenotypes:
+  t2dm:
+    mesh_ui: D003924
+    name: Diabetes Mellitus, Type 2
+    entry_terms:
+    - text: Diabetes Mellitus, Type 2
+      source: mesh_entry_term
+    - text: Diabetes Mellitus, Adult-Onset
+      source: mesh_entry_term
+    - text: Adult-Onset Diabetes Mellitus
+      source: mesh_entry_term
+    - text: Diabetes Mellitus, Adult Onset
+      source: mesh_entry_term
+    - text: Diabetes Mellitus, Ketosis-Resistant
+      source: mesh_entry_term
+    - text: Diabetes Mellitus, Ketosis Resistant
+      source: mesh_entry_term
+    - text: Ketosis-Resistant Diabetes Mellitus
+      source: mesh_entry_term
+    - text: NIDDM
+      source: mesh_entry_term
+    - text: Diabetes Mellitus, Maturity-Onset
+      source: mesh_entry_term
+    - text: Diabetes Mellitus, Maturity Onset
+      source: mesh_entry_term
+    - text: Diabetes Mellitus, Non Insulin Dependent
+      source: mesh_entry_term
+    - text: Diabetes Mellitus, Non-Insulin-Dependent
+      source: mesh_entry_term
+    - text: Non-Insulin-Dependent Diabetes Mellitus
+      source: mesh_entry_term
+    - text: Diabetes Mellitus, Noninsulin Dependent
+      source: mesh_entry_term
+    - text: Diabetes Mellitus, Noninsulin-Dependent
+      source: mesh_entry_term
+    - text: Diabetes Mellitus, Slow-Onset
+      source: mesh_entry_term
+    - text: Diabetes Mellitus, Slow Onset
+      source: mesh_entry_term
+    - text: Slow-Onset Diabetes Mellitus
+      source: mesh_entry_term
+    - text: Diabetes Mellitus, Stable
+      source: mesh_entry_term
+    - text: Stable Diabetes Mellitus
+      source: mesh_entry_term
+    - text: Diabetes Mellitus, Type II
+      source: mesh_entry_term
+    - text: Maturity-Onset Diabetes
+      source: mesh_entry_term
+    - text: Diabetes, Maturity-Onset
+      source: mesh_entry_term
+    - text: Maturity Onset Diabetes
+      source: mesh_entry_term
+    - text: Maturity-Onset Diabetes Mellitus
+      source: mesh_entry_term
+    - text: Maturity Onset Diabetes Mellitus
+      source: mesh_entry_term
+    - text: MODY (Maturity-onset diabetes of the young)
+      source: mesh_entry_term
+    - text: Noninsulin-Dependent Diabetes Mellitus
+      source: mesh_entry_term
+    - text: Noninsulin Dependent Diabetes Mellitus
+      source: mesh_entry_term
+    - text: Type 2 Diabetes
+      source: mesh_entry_term
+    - text: Diabetes, Type 2
+      source: mesh_entry_term
+    - text: Type 2 Diabetes Mellitus
+      source: mesh_entry_term
+    - text: AODM
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - Berman
+      - UMLS
+      - Wikipedia
+    - text: DM2
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - ADAM
+      - Stetson
+      - UMLS
+      - Vanderbilt Clinic Notes
+      - Vanderbilt Discharge Sums
+    - text: T2DM
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - ADAM
+      - UMLS
+      - Wikipedia
+    - text: T(2)DM
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - UMLS
+    - text: MOD
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - ADAM
+      - UMLS
+    - text: T2D
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - ADAM
+      - UMLS
+    - text: DM-2
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - ADAM
+    - text: DM
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - ADAM
+    - text: T2-DM
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - ADAM
+    - text: modm
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - Berman
+    - text: DMII
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - Stetson
+      - Vanderbilt Discharge Sums
+    manual_clinical_modifiers:
+    - text: HbA1c >= 6.5
+      source: expert_curated
+    - text: DM
+      source: expert_curated
+      note: context-disambiguated required (can also mean dermatomyositis, diabetes
+        mellitus type unknown)
+  ckd:
+    mesh_ui: D051436
+    name: Renal Insufficiency, Chronic
+    entry_terms:
+    - text: Renal Insufficiency, Chronic
+      source: mesh_entry_term
+    - text: Chronic Renal Insufficiencies
+      source: mesh_entry_term
+    - text: Renal Insufficiencies, Chronic
+      source: mesh_entry_term
+    - text: Chronic Kidney Insufficiency
+      source: mesh_entry_term
+    - text: Chronic Kidney Insufficiencies
+      source: mesh_entry_term
+    - text: Kidney Insufficiencies, Chronic
+      source: mesh_entry_term
+    - text: Chronic Renal Insufficiency
+      source: mesh_entry_term
+    - text: Kidney Insufficiency, Chronic
+      source: mesh_entry_term
+    - text: Chronic Kidney Diseases
+      source: mesh_entry_term
+    - text: Chronic Kidney Disease
+      source: mesh_entry_term
+    - text: Disease, Chronic Kidney
+      source: mesh_entry_term
+    - text: Diseases, Chronic Kidney
+      source: mesh_entry_term
+    - text: Kidney Disease, Chronic
+      source: mesh_entry_term
+    - text: Kidney Diseases, Chronic
+      source: mesh_entry_term
+    - text: Chronic Renal Diseases
+      source: mesh_entry_term
+    - text: Chronic Renal Disease
+      source: mesh_entry_term
+    - text: Disease, Chronic Renal
+      source: mesh_entry_term
+    - text: Diseases, Chronic Renal
+      source: mesh_entry_term
+    - text: Renal Disease, Chronic
+      source: mesh_entry_term
+    - text: Renal Diseases, Chronic
+      source: mesh_entry_term
+    - text: CRI
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - ADAM
+      - Berman
+      - Stetson
+      - UMLS
+      - Vanderbilt Clinic Notes
+      - Vanderbilt Discharge Sums
+      - Wikipedia
+    - text: CRD
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - ADAM
+      - Berman
+      - UMLS
+      - Wikipedia
+    - text: CKI
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - UMLS
+    - text: CKD
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - ADAM
+      - UMLS
+      - Vanderbilt Clinic Notes
+      - Vanderbilt Discharge Sums
+      - Wikipedia
+    manual_clinical_modifiers:
+    - text: CKD stage 3
+      source: expert_curated
+    - text: CKD stage 4
+      source: expert_curated
+    - text: CKD stage 5
+      source: expert_curated
+    - text: CKD3
+      source: expert_curated
+    - text: CKD4
+      source: expert_curated
+    - text: CKD5
+      source: expert_curated
+    - text: CKD5D
+      source: expert_curated
+    - text: on HD
+      source: expert_curated
+    - text: on PD
+      source: expert_curated
+    - text: dialysis-dependent
+      source: expert_curated
+  aki:
+    mesh_ui: D058186
+    name: Acute Kidney Injury
+    entry_terms:
+    - text: Acute Kidney Injury
+      source: mesh_entry_term
+    - text: Acute Kidney Injuries
+      source: mesh_entry_term
+    - text: Kidney Injuries, Acute
+      source: mesh_entry_term
+    - text: Kidney Injury, Acute
+      source: mesh_entry_term
+    - text: Acute Renal Injury
+      source: mesh_entry_term
+    - text: Acute Renal Injuries
+      source: mesh_entry_term
+    - text: Renal Injuries, Acute
+      source: mesh_entry_term
+    - text: Renal Injury, Acute
+      source: mesh_entry_term
+    - text: Kidney Failure, Acute
+      source: mesh_entry_term
+    - text: Acute Kidney Failures
+      source: mesh_entry_term
+    - text: Kidney Failures, Acute
+      source: mesh_entry_term
+    - text: Acute Kidney Failure
+      source: mesh_entry_term
+    - text: Acute Renal Failure
+      source: mesh_entry_term
+    - text: Acute Renal Failures
+      source: mesh_entry_term
+    - text: Renal Failures, Acute
+      source: mesh_entry_term
+    - text: Renal Failure, Acute
+      source: mesh_entry_term
+    - text: Renal Insufficiency, Acute
+      source: mesh_entry_term
+    - text: Acute Renal Insufficiencies
+      source: mesh_entry_term
+    - text: Renal Insufficiencies, Acute
+      source: mesh_entry_term
+    - text: Acute Kidney Insufficiency
+      source: mesh_entry_term
+    - text: Acute Renal Insufficiency
+      source: mesh_entry_term
+    - text: Kidney Insufficiency, Acute
+      source: mesh_entry_term
+    - text: Acute Kidney Insufficiencies
+      source: mesh_entry_term
+    - text: Kidney Insufficiencies, Acute
+      source: mesh_entry_term
+    - text: ARF
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - ADAM
+      - Berman
+      - Stetson
+      - UMLS
+      - Vanderbilt Clinic Notes
+      - Vanderbilt Discharge Sums
+      - Wikipedia
+    - text: ARI
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - ADAM
+      - Berman
+      - UMLS
+    - text: AKI
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - UMLS
+      - Vanderbilt Discharge Sums
+    manual_clinical_modifiers:
+    - text: KDIGO stage 1
+      source: expert_curated
+    - text: KDIGO stage 2
+      source: expert_curated
+    - text: KDIGO stage 3
+      source: expert_curated
+    - text: AKIN
+      source: expert_curated
+    - text: RIFLE
+      source: expert_curated
+  heart_failure:
+    mesh_ui: D006333
+    name: Heart Failure
+    entry_terms:
+    - text: Heart Failure
+      source: mesh_entry_term
+    - text: Cardiac Failure
+      source: mesh_entry_term
+    - text: Heart Decompensation
+      source: mesh_entry_term
+    - text: Decompensation, Heart
+      source: mesh_entry_term
+    - text: Congestive Heart Failure
+      source: mesh_entry_term
+    - text: Heart Failure, Congestive
+      source: mesh_entry_term
+    - text: Heart Failure, Right-Sided
+      source: mesh_entry_term
+    - text: Heart Failure, Right Sided
+      source: mesh_entry_term
+    - text: Right-Sided Heart Failure
+      source: mesh_entry_term
+    - text: Right Sided Heart Failure
+      source: mesh_entry_term
+    - text: Heart Failure, Left-Sided
+      source: mesh_entry_term
+    - text: Heart Failure, Left Sided
+      source: mesh_entry_term
+    - text: Left-Sided Heart Failure
+      source: mesh_entry_term
+    - text: Left Sided Heart Failure
+      source: mesh_entry_term
+    - text: Myocardial Failure
+      source: mesh_entry_term
+    - text: CF
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - ADAM
+      - Berman
+      - UMLS
+    - text: CHF
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - ADAM
+      - Berman
+      - Stetson
+      - UMLS
+      - Vanderbilt Clinic Notes
+      - Vanderbilt Discharge Sums
+      - Wikipedia
+    - text: CCF
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - UMLS
+    - text: mf
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - Berman
+    manual_clinical_modifiers:
+    - text: HFrEF
+      source: expert_curated
+    - text: HFpEF
+      source: expert_curated
+    - text: HFmrEF
+      source: expert_curated
+    - text: NYHA II
+      source: expert_curated
+    - text: NYHA III
+      source: expert_curated
+    - text: NYHA IV
+      source: expert_curated
+    - text: EF<40
+      source: expert_curated
+    - text: EF <40%
+      source: expert_curated
+    - text: reduced ejection fraction
+      source: expert_curated
+    - text: preserved ejection fraction
+      source: expert_curated
+  hypertension:
+    mesh_ui: D006973
+    name: Hypertension
+    entry_terms:
+    - text: Hypertension
+      source: mesh_entry_term
+    - text: Blood Pressure, High
+      source: mesh_entry_term
+    - text: Blood Pressures, High
+      source: mesh_entry_term
+    - text: High Blood Pressure
+      source: mesh_entry_term
+    - text: High Blood Pressures
+      source: mesh_entry_term
+    - text: HT
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - Berman
+      - UMLS
+      - Wikipedia
+    - text: HTN
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - ADAM
+      - Berman
+      - Columbia
+      - Stetson
+      - UMLS
+      - Vanderbilt Clinic Notes
+      - Vanderbilt Discharge Sums
+      - Wikipedia
+    - text: HPT
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - UMLS
+    - text: HBP
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - ADAM
+      - Berman
+      - UMLS
+      - Wikipedia
+    - text: 1K1C
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - ADAM
+    - text: 1K-1C
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - ADAM
+    - text: 2K1C
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - ADAM
+    - text: HTA
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - ADAM
+    - text: PHTN
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - ADAM
+    - text: SDH
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - ADAM
+    - text: bp+
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - Berman
+    - text: hpn
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - Berman
+    - text: hypertens
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - Berman
+    manual_clinical_modifiers:
+    - text: stage 1 HTN
+      source: expert_curated
+    - text: stage 2 HTN
+      source: expert_curated
+    - text: essential HTN
+      source: expert_curated
+    - text: systolic HTN
+      source: expert_curated
+    - text: diastolic HTN
+      source: expert_curated
+    - text: hypertensive urgency
+      source: expert_curated
+    - text: hypertensive emergency
+      source: expert_curated
+    - text: malignant HTN
+      source: expert_curated
+  obesity:
+    mesh_ui: D009765
+    name: Obesity
+    entry_terms:
+    - text: Obesity
+      source: mesh_entry_term
+    - text: OB
+      source: meta_inventory_2021
+      meta_inventory_sources:
+      - UMLS
+    manual_clinical_modifiers:
+    - text: BMI >= 30
+      source: expert_curated
+    - text: BMI > 30
+      source: expert_curated
+    - text: BMI >=35
+      source: expert_curated
+    - text: BMI >=40
+      source: expert_curated
+    - text: class I obesity
+      source: expert_curated
+    - text: class II obesity
+      source: expert_curated
+    - text: class III obesity
+      source: expert_curated
+    - text: morbidly obese
+      source: expert_curated
+    - text: morbid obesity
+      source: expert_curated
+    - text: severely obese
+      source: expert_curated
+    - text: severe obesity
+      source: expert_curated
+    - text: abdominal obesity
+      source: expert_curated
+    - text: central obesity
+      source: expert_curated
+    - text: visceral obesity
+      source: expert_curated
+    - text: s/p RYGB
+      source: expert_curated
+    - text: s/p sleeve gastrectomy
+      source: expert_curated
+    - text: post-bariatric
+      source: expert_curated
