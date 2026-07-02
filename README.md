@@ -11,10 +11,18 @@ ConText keyword floor, scoring, and `figures.py`. Run modules as
 phenotype criteria, the synonym lexicon, and the judge prompt.
 
 `data/results/` has the per-model predictions (full and redacted), the frontier
-reference with hard-case flags, and the keyword-floor predictions.
-`data/subset/cases_500.parquet` is the 500-case evaluation set (stratification
-seed 42), narratives included. `python src/figures.py` builds the four paper
-figures from the results.
+reference with hard-case flags, the keyword-floor predictions, and
+`parse_failures.csv` (the 36 API-error cells, 18 each for two models, that were
+dropped from those models' scoring). `data/cache/cases_curated_500.parquet` is the
+500-case evaluation set (stratification seed 42), narratives included. `python
+src/figures.py` builds the four paper figures from the results; `src/bootstrap_ci.py`
+computes the case-level bootstrap confidence intervals.
+
+Environment: `pyproject.toml` lists dependencies and `requirements-lock.txt` pins
+the exact versions used. The ConText keyword floor uses medspaCy 1.3.1 with spaCy
+3.7.5 (default ConText rules on a blank English pipeline); those versions
+regenerate `data/results/floor_context_preds.parquet` bit-for-bit via
+`python -m src.floor_context`.
 
 Code is MIT. Everything under `data/` derives from PMC-Patients (Zhao et al.,
 Scientific Data, 2023) and carries its license, CC BY-NC-SA 4.0.

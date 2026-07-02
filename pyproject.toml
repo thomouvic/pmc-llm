@@ -17,6 +17,10 @@ dependencies = [
     "tenacity>=8.2",
     "rich>=13",
     "tqdm>=4.66",
+    # keyword floor (ConText negation); these exact versions reproduce
+    # data/results/floor_context_preds.parquet bit-for-bit. See requirements-lock.txt.
+    "medspacy==1.3.1",
+    "spacy==3.7.5",
 ]
 
 [tool.uv]
