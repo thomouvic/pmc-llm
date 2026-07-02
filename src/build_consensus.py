@@ -97,11 +97,31 @@ def main() -> None:
         agree = int(sub["agree"].sum())
         hard = int(sub["hard_case"].sum())
         kappa = cohens_kappa(sub["claude_label"], sub["codex_label"]) if n else float("nan")
+        # Present/absent (binary) view: collapse yes/no/uncertain to yes vs not-yes.
+        # This is what the paper's per-condition reliability table reports, since the
+        # deployable call is ultimately binary; it differs from the three-category
+        # kappa above because it does not penalize a yes/no-vs-uncertain split.
+        cl_bin = sub["claude_label"].eq("yes")
+        co_bin = sub["codex_label"].eq("yes")
+        # Two-category Cohen's kappa on the present/absent call (yes vs not-yes).
+        if n:
+            po_b = (cl_bin.values == co_bin.values).mean()
+            pc, pg = cl_bin.mean(), co_bin.mean()
+            pe_b = pc * pg + (1 - pc) * (1 - pg)
+            kappa_bin = 1.0 if pe_b >= 1.0 else (po_b - pe_b) / (1.0 - pe_b)
+        else:
+            kappa_bin = float("nan")
+        n11 = int((cl_bin & co_bin).sum())          # both call positive
+        n_disagree_pos = int((cl_bin ^ co_bin).sum())  # exactly one calls positive
+        # Specific positive agreement = 2a / (2a + b + c).
+        pos_agree = (2 * n11) / (2 * n11 + n_disagree_pos) if (2 * n11 + n_disagree_pos) else float("nan")
         rows.append({
             "phenotype": p, "n_usable": n,
             "agreement_rate": round(agree / n, 4) if n else float("nan"),
             "n_agree": agree, "n_hard_case": hard,
             "cohens_kappa": round(kappa, 4) if n else float("nan"),
+            "cohens_kappa_binary": round(kappa_bin, 4) if n else float("nan"),
+            "pos_agreement": round(pos_agree, 4) if n else float("nan"),
             "ref_yes": int((sub["reference_label"] == "yes").sum()),
             "ref_no": int((sub["reference_label"] == "no").sum()),
             "ref_uncertain": int((sub["reference_label"] == "uncertain").sum()),
